@@ -119,7 +119,7 @@ class SteamSession:
             else:
                 raise Exception()
 
-        except Exception as error:
+        except:
             pass
 
         return False
@@ -148,7 +148,7 @@ class SteamSession:
             else:
                 raise Exception()
 
-        except Exception as error:
+        except:
             pass
 
         return False
@@ -164,7 +164,7 @@ class SteamSession:
             else:
                 raise Exception()
 
-        except Exception as error:
+        except:
             pass
 
         return False
@@ -182,7 +182,7 @@ class SteamSession:
             else:
                 raise Exception()
 
-        except Exception as error:
+        except:
             pass
 
         return False
@@ -205,7 +205,7 @@ class SteamSession:
             else:
                 raise Exception()
 
-        except Exception as error:
+        except:
             pass
 
         return False
@@ -230,7 +230,7 @@ class SteamSession:
             else:
                 raise Exception()
 
-        except Exception as error:
+        except:
             pass
 
         return False
@@ -257,7 +257,7 @@ class SteamSession:
             print(f"Steam ID: {self.steam_id}")
             return self.session
 
-        except Exception as error:
+        except:
             pass
 
         return False
@@ -269,4 +269,5 @@ class SteamSession:
         self.submit_email_code(input("[?] Enter OTP Code: "))
         self.poll_auth_session()
         self.finalize_login()
+
         self.set_tokens()
